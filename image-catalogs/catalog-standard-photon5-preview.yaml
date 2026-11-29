@@ -6,10 +6,10 @@ metadata:
     images.cnpg.io/family: postgresql
     images.cnpg.io/type: standard
     images.cnpg.io/os: photon5
-    images.cnpg.io/date: "20261128"
+    images.cnpg.io/date: "20261129"
     images.cnpg.io/publisher: docker.io
     images.cnpg.io/channel: preview
 spec:
   images:
     - major: 19
-      image: docker.io/pcm0/postgres@sha256:0b1d2e8772bc3517c89339e16a53917bcfdc25e97173a225cd0c88561167d7b0
+      image: docker.io/pcm0/postgres@sha256:272405f6e46766d71387d57745ae0e677f887402efe0746bb8ab13727f47b1db
