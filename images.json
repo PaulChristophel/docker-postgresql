@@ -88,8 +88,13 @@
     },
     "tumbleweed": {
       "name": "tumbleweed",
+<<<<<<< Updated upstream
       "version": "20261129",
       "base": "docker.io/opensuse/tumbleweed:latest@sha256:d498aaf485f4ab9734c6325ce896351aac3eb76f44bad43f4b08999c28a22f77"
+=======
+      "version": "20261130",
+      "base": "docker.io/opensuse/tumbleweed:latest@sha256:472373e4e83d9ad3094fb3c84dc46a1fd60acac73c300d44a44120ec7d2e5944"
+>>>>>>> Stashed changes
     }
   },
   "postgresql": [
@@ -97,37 +102,37 @@
       "major": 16,
       "version": "16.16",
       "sha256": "9d5cd8633043b75740d5d59749c6b7365e6aeb53c47098b1a5e80bb18f87881a",
-      "pgaudit_version": "16.1",
-      "pgaudit_commit": "a81792e8a4ea8f7aaf75bd610fcc4c2f96650bdc",
-      "pgaudit_sha256": "92e9c932ee0b07cbd041187bed04faae23769b80a0bca89800fcaddbf7131153",
+      "pgaudit_version": "16.2",
+      "pgaudit_commit": "25c56a8c778e63f320bb0ff813197dbb7a0eb8fa",
+      "pgaudit_sha256": "ed9fa55d104907b30fbb262e1d73544cb9fa8c75ade065dcc542238ef4cd8bea",
       "channel": "stable"
     },
     {
       "major": 17,
       "version": "17.12",
       "sha256": "9cf136a703d8ee2f83465c43be4e9e8e7930c82b0bfba13be7e2537be769ac55",
-      "pgaudit_version": "17.1",
-      "pgaudit_commit": "538f89a93d8fd0d8913f3d740cacaea7b7eb66d9",
-      "pgaudit_sha256": "ff3b173ccc78ec05a467499bd508d1c586510446b5f5dd86ed3e4769993d561f",
+      "pgaudit_version": "17.2",
+      "pgaudit_commit": "0ba8e31123ee511850c78ab678de7f7706ba79dd",
+      "pgaudit_sha256": "91f4efd5d4a5843be3e89f5c7f08b4bb693fda9b973bf22a43fd3911b878349c",
       "channel": "stable"
     },
     {
       "major": 18,
       "version": "18.7",
       "sha256": "441dfae4280cae3e0425e5f876f80559fb0731c140f1aae22b3e5a54d0411bfd",
-      "pgaudit_version": "18.0",
-      "pgaudit_commit": "f39f8dbb15dc5bd4cbe5f1e5abe0d930ed7593a8",
-      "pgaudit_sha256": "bbfc57be090c82b4efd8f8ed7f613e2d8537c38c35f25bb2d1c005d5747ef2e4",
+      "pgaudit_version": "18.1",
+      "pgaudit_commit": "91b7db030d44c1b5585f851de1923eeec1b2d625",
+      "pgaudit_sha256": "f146bb96a4884854780826bce2fb9a3d5c503922509892c501405df8bb9e5d44",
       "channel": "stable"
     },
     {
       "major": 19,
-      "version": "19rc2",
-      "sha256": "23a7bb862e4bac395c047305ed0084117b01e71255ce858b907cdcd78ce40351",
+      "version": "19.0",
+      "sha256": "a89fd70efbad6a08c7dbed8d4872e3af30170d9e5ca9dc7906523be95b4e692d",
       "pgaudit_version": "19.0",
-      "pgaudit_commit": "2a7322004a90ebb8cf51d929e3dcf79e791b557e",
-      "pgaudit_sha256": "7cd6459585ed87d5a9137db00673875633b91b7cd14dd24d591f141b2a4a4140",
-      "channel": "preview"
+      "pgaudit_commit": "ee057ae20ec67997746aa10771d696c6406d7270",
+      "pgaudit_sha256": "96733fde206cd45c0523900866b4d0ca293a1dd701b16b765697c45d1e16733a",
+      "channel": "stable"
     }
   ],
   "variants": [

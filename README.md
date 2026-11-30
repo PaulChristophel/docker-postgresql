@@ -41,8 +41,9 @@ PostgreSQL feature set and CloudNativePG compatibility.
 The release workflow currently builds 32 images: four PostgreSQL release lines
 across four operating-system variants, each with standard and untrusted variants.
 
-- PostgreSQL 16 through 18 are published through the stable catalogs.
-- PostgreSQL 19 prereleases are published through separate preview catalogs.
+- PostgreSQL 16 through 19 are published through the stable catalogs.
+- Future PostgreSQL prereleases are published through separate `-preview`
+  catalogs when a release is assigned the `preview` channel in `images.json`.
 - Each OS has a standard variant and a corresponding `-untrusted` variant.
 - Images currently target `linux/amd64`.
 
@@ -91,14 +92,14 @@ their untrusted procedural languages. Tags ending in `-untrusted` add
 Tags combine a PostgreSQL version with the image variant. For example:
 
 ```text
-18.7-standard-photon5
-18-standard-tumbleweed
-18-standard-rocky10-untrusted
+19.0-standard-photon5
+19-standard-tumbleweed
+19-standard-rocky10-untrusted
 ```
 
 Full-version tags identify a particular PostgreSQL release. Major-version tags
 move when a new minor release is published. The `latest` tag follows the
-current PostgreSQL 18 Photon OS standard image.
+current PostgreSQL 19 Photon OS standard image.
 
 For production deployments, prefer the immutable digests recorded in the
 CloudNativePG catalogs under `image-catalogs/`.
@@ -136,8 +137,8 @@ cluster requires Perl, Python, or Tcl untrusted procedural languages.
 ## Building locally
 
 The Dockerfiles accept the same build arguments used by the release workflow.
-Their defaults currently build PostgreSQL 18.7 with pg_cron 1.6.8, pgvector
-0.8.7, and pgAudit 18.0. For a local Photon build using those defaults:
+Their defaults currently build PostgreSQL 19.0 with pg_cron 1.6.8, pgvector
+0.8.7, and pgAudit 19.0. For a local Photon build using those defaults:
 
 ```sh
 /opt/homebrew/bin/podman build \

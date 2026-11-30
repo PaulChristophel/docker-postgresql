@@ -80,7 +80,7 @@ jobs:
           tags: |
             type=raw,value=${{ matrix.postgresql.version }}-${{ matrix.variant.tag }}
             type=raw,value=${{ matrix.postgresql.major }}-${{ matrix.variant.tag }}
-            type=raw,value=latest,enable=${{ matrix.postgresql.major == 18 && matrix.variant.tag == 'standard-photon5' }}
+            type=raw,value=latest,enable=${{ matrix.postgresql.major == 19 && matrix.variant.tag == 'standard-photon5' }}
             type=sha,prefix=${{ matrix.postgresql.major }}-${{ matrix.variant.tag }}-sha-
           annotations: |
             org.opencontainers.image.title=CloudNativePG PostgreSQL ${{ matrix.postgresql.version }} (${{ matrix.variant.tag }})
