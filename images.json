@@ -79,7 +79,7 @@
     "azure3": {
       "name": "azurelinux",
       "version": "3.0",
-      "base": "mcr.microsoft.com/azurelinux/base/core:3.0@sha256:a333b3233076d8b47d63237760e7b36576c0fe47fbf670d5d3517d2fd6fe5030"
+      "base": "mcr.microsoft.com/azurelinux/base/core:3.0@sha256:d0364d7a968b9f88631fd0c84b007339d9598b5fcdb2e9bfda0a8c898f7ba742"
     },
     "azure4": {
       "name": "azurelinux",
@@ -88,8 +88,8 @@
     },
     "tumbleweed": {
       "name": "tumbleweed",
-      "version": "20261202",
-      "base": "docker.io/opensuse/tumbleweed:latest@sha256:de198006bb92ea500f18a3b34fc8d06f2aab019e0eeb42f0963e002633ab2f4f"
+      "version": "20261203",
+      "base": "docker.io/opensuse/tumbleweed:latest@sha256:76a7b6eb0b31968a2d090dfa9351da7c9f27ef35feb61dcae044a745cd4d7dd5"
     }
   },
   "postgresql": [
