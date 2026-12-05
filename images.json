@@ -88,8 +88,8 @@
     },
     "tumbleweed": {
       "name": "tumbleweed",
-      "version": "20261204",
-      "base": "docker.io/opensuse/tumbleweed:latest@sha256:7ee264de3835841350e80f7b17eb8040d3f4344099a8f9b1e1d0a78a51c4fda5"
+      "version": "20261205",
+      "base": "docker.io/opensuse/tumbleweed:latest@sha256:bfff942fd3fe4406e415452312ba9937a884dc3c7be111ded112b41508ad1a3d"
     }
   },
   "postgresql": [
