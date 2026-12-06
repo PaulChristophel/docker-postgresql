@@ -69,7 +69,7 @@
     "rocky10": {
       "name": "rockylinux",
       "version": "10",
-      "base": "docker.io/rockylinux/rockylinux:10-ubi-micro@sha256:dbf552d8a31ce65fecf38fdc4eb5f63258b9223132cf1f2fce0b648da681d34d"
+      "base": "docker.io/rockylinux/rockylinux:10-ubi-micro@sha256:d41b53175b2f2b611828a9fd3e127bc4d79d6327f3a679ff7ff4c19157b43852"
     },
     "alma10": {
       "name": "almalinux-kitten",
@@ -88,8 +88,8 @@
     },
     "tumbleweed": {
       "name": "tumbleweed",
-      "version": "20261205",
-      "base": "docker.io/opensuse/tumbleweed:latest@sha256:bfff942fd3fe4406e415452312ba9937a884dc3c7be111ded112b41508ad1a3d"
+      "version": "20261206",
+      "base": "docker.io/opensuse/tumbleweed:latest@sha256:83efa1d3f76a18561fcee39b587997f71d992dec272bc50b79f429578ac8eeec"
     }
   },
   "postgresql": [
