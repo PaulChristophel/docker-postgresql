@@ -196,12 +196,12 @@ RUN runtime_packages="\
       findutils \
       libsqlite3-0 \
       libssh2-1 \
-      libicu78 \
+      libicu79 \
       krb5 \
       pam \
       libxml2-16 \
       libxslt1 \
-      libLLVM22 \
+      libLLVM23 \
       libuuid1 \
       liblz4-1 \
       libldap2 \
