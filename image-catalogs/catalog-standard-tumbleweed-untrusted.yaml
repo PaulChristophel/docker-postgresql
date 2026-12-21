@@ -12,10 +12,10 @@ metadata:
 spec:
   images:
     - major: 16
-      image: docker.io/pcm0/postgres@sha256:852ca38766025e76dea8085d66d5eaed72f5acda5dff312094d49fbd7ac89210
+      image: docker.io/pcm0/postgres@sha256:a78dbf1ad44effc1725c29805ba6083e2e6742fcb25954a2566757fdfc1d0a6c
     - major: 17
-      image: docker.io/pcm0/postgres@sha256:9d3068c1a696bda329c906cad671d551f48846d5ed043453494e47060dfcd4e0
+      image: docker.io/pcm0/postgres@sha256:f46af463abe783aa38b06679d5832b197da6b33e7325d1b0faafe2cb72714cb0
     - major: 18
-      image: docker.io/pcm0/postgres@sha256:b343b5a1dc124b1a13d995bcf574a7d06203f4cdb288ef9ea7202e355a2270cc
+      image: docker.io/pcm0/postgres@sha256:4ecf58a7b3b8120174b853bebdfe863c2b45c53b0d69f5c421ea08cb0b9c444f
     - major: 19
-      image: docker.io/pcm0/postgres@sha256:9f2f49750b997efed24eccc76ad9d1b7f48ca872f22fa509bd6e52ac04667cd2
+      image: docker.io/pcm0/postgres@sha256:5ecc1a44923279ef2e275bac0026d386175cfab297ec9780a1a9fc851e03900e
