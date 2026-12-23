@@ -6,16 +6,16 @@ metadata:
     images.cnpg.io/family: postgresql
     images.cnpg.io/type: standard
     images.cnpg.io/os: rocky10
-    images.cnpg.io/date: "20261221"
+    images.cnpg.io/date: "20261223"
     images.cnpg.io/publisher: docker.io
     images.cnpg.io/languages: untrusted
 spec:
   images:
     - major: 16
-      image: docker.io/pcm0/postgres@sha256:4ba7d3261dd0bc58abb43e2da46b503b4eec237879b3279f287a577ab8540ad1
+      image: docker.io/pcm0/postgres@sha256:6f3aebf7ee0f7431dc69015c7c9c5382b7595cffd525b318001dfe1d8e918256
     - major: 17
-      image: docker.io/pcm0/postgres@sha256:079d409a69ad60ea91b1051751489d56380436e5b9ff4398867732e296505a61
+      image: docker.io/pcm0/postgres@sha256:438d1fb054e95057376aefdf7fd3121732f79dd3dadc90de3265ef08688775e1
     - major: 18
-      image: docker.io/pcm0/postgres@sha256:c520a1f64126715714da85f385902185be82e3a35172fdec6867b678b4537a79
+      image: docker.io/pcm0/postgres@sha256:3f44375da9e016ae7614f8a1e90457c6069cab1330cf4380bee3879f7e281be3
     - major: 19
-      image: docker.io/pcm0/postgres@sha256:7000e9bcaca321e83e663d847c95d96d284a8c4f5d1e7fe27125fdf00c00190f
+      image: docker.io/pcm0/postgres@sha256:81e780e57bfb9ca5030e69907a07b41f5b2bbfc3cfdaa3016af65c7a76f7d7d9
